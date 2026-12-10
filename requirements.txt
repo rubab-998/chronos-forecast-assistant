@@ -1,0 +1,16 @@
+# Intel Macs: PyTorch's last x86_64 macOS build is 2.2.2 (needs Python <= 3.12),
+# which in turn needs transformers 4.x and numpy 1.x. Apple Silicon / Linux /
+# Windows can relax these pins.
+torch==2.2.2
+transformers>=4.48,<4.50
+numpy<2
+chronos-forecasting>=2.0
+pandas
+matplotlib
+tabulate
+streamlit
+openai
+azure-identity
+cryptography<51
+python-dotenv
+pytest
