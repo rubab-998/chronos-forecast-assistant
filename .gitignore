@@ -1,0 +1,6 @@
+.venv/
+.env
+.hf-cache/
+__pycache__/
+.pytest_cache/
+.DS_Store
